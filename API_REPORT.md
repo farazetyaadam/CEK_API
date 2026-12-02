@@ -1,14 +1,12 @@
 # 📊 LAPORAN STATUS API GEMINI
 
-> **Update Terakhir:** 01 December 2026 | 13:09:32 GMT
+> **Update Terakhir:** 02 December 2026 | 19:16:34 GMT
 
 ### ✅ Model yang Siap Digunakan (generateContent)
 Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
 
 | ID Model (Gunakan ini) | Nama Model | Status |
 | :--- | :--- | :--- |
-| **** | Gemini 2.5 Flash | READY ✅ |
-| **** | Gemini 2.5 Pro | READY ✅ |
 | **** | Gemini 2.5 Flash Preview TTS | READY ✅ |
 | **** | Gemini 2.5 Pro Preview TTS | READY ✅ |
 | **** | Gemma 4 26B A4B IT | READY ✅ |
@@ -16,6 +14,8 @@ Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
 | **** | Gemini Flash Latest | READY ✅ |
 | **** | Gemini Flash-Lite Latest | READY ✅ |
 | **** | Gemini Pro Latest | READY ✅ |
+| **** | Gemini 2.5 Pro | READY ✅ |
+| **** | Gemini 2.5 Flash | READY ✅ |
 | **** | Gemini 2.5 Flash-Lite | READY ✅ |
 | **** | Nano Banana | READY ✅ |
 | **** | Gemini 3 Flash Preview | READY ✅ |
