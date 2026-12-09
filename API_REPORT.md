@@ -1,6 +1,6 @@
 # 📊 LAPORAN STATUS API GEMINI
 
-> **Update Terakhir:** 08 December 2026 | 09:05:03 GMT
+> **Update Terakhir:** 09 December 2026 | 08:39:56 GMT
 
 ### ✅ Model yang Siap Digunakan (generateContent)
 Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
@@ -30,6 +30,7 @@ Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
 | **** | Nano Banana 2 | READY ✅ |
 | **** | Nano Banana 2 Lite | READY ✅ |
 | **** | Nano Banana 2.1 | READY ✅ |
+| **** | Nano Banana 3 | READY ✅ |
 | **** | Gemini 3.5 Flash | READY ✅ |
 | **** | Gemini 3.5 Flash Lite | READY ✅ |
 | **** | Gemini Omni Flash Preview | READY ✅ |
