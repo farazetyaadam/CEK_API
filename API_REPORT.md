@@ -1,6 +1,6 @@
 # 📊 LAPORAN STATUS API GEMINI
 
-> **Update Terakhir:** 10 December 2026 | 12:08:39 GMT
+> **Update Terakhir:** 11 December 2026 | 12:53:32 GMT
 
 ### ✅ Model yang Siap Digunakan (generateContent)
 Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
@@ -52,6 +52,7 @@ Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
 | **** | Gemini 3.8 Flash Lite TTS | READY ✅ |
 | **** | Gemini Robotics-ER 2 Preview | READY ✅ |
 | **** | Gemini 2.5 Computer Use Preview 10-2025 | READY ✅ |
+| **** | Gemini Transcribe 1 | READY ✅ |
 | **** | Antigravity Agent Preview | READY ✅ |
 | **** | Antigravity Agent Preview | READY ✅ |
 | **** | Antigravity Agent Preview Latest | READY ✅ |
