@@ -1,6 +1,6 @@
 # 📊 LAPORAN STATUS API GEMINI
 
-> **Update Terakhir:** 18 December 2026 | 03:17:32 GMT
+> **Update Terakhir:** 19 December 2026 | 03:11:24 GMT
 
 ### ✅ Model yang Siap Digunakan (generateContent)
 Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
@@ -44,6 +44,8 @@ Salin ID Model di bawah ini untuk digunakan di skrip otonom Anda:
 | **** | Gemini 4 Carbon | READY ✅ |
 | **** | Gemini 4 Hydrogen | READY ✅ |
 | **** | Gemini 4 Neon | READY ✅ |
+| **** | Gemini Helium | READY ✅ |
+| **** | Gemini 4 Helium | READY ✅ |
 | **** | Lyria 3 Clip Preview | READY ✅ |
 | **** | Lyria 3 Pro Preview | READY ✅ |
 | **** | Lyria 3.5 | READY ✅ |
